@@ -7,7 +7,7 @@ It supports basic arithmetic operations and demonstrates JavaScript concepts lik
 
 ## Preview
 
-Test the live version [here](#)
+Test the live version [here](https://047hashim.github.io/calculator/)
 
 ![Calculator Screenshot](./image-source/screenshot.png)
 
